@@ -1,4 +1,5 @@
 # MINIGUIA-ESTUDOS-NOTEBOOKLM
+**Teste o projeto na prática:** [EA FC 26 - Central Tática](https://notebooklm.google.com/notebook/cdf546d5-bdeb-46e0-8cd2-61a4dda5fe71)
 ## 1. Contexto e Objetivos
 ### Assunto: 
 Este repositório documenta a criação de um guia definitivo focado no aprimoramento da eficiência e eficácia tática no EA Sports FC 26 (Modo Carreira de Manager). O foco principal é a leitura do esquema do adversário e a criação de counter-tactics utilizando o novo sistema de inteligência tática (FC IQ e Player Roles).
