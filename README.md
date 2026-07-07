@@ -9,10 +9,14 @@ Este repositório documenta a criação de um guia definitivo focado no aprimora
 4. Criar uma base de conhecimento no NotebookLM para consultar rapidamente soluções táticas durante a temporada.
 ## 2. Curadoria de Fontes
 Para alimentar o NotebookLM e criar uma base de dados robusta, as seguintes fontes abertas foram selecionadas:
-1. EA Pitch Notes - FC IQ & Táticas Profundas: O blog oficial dos desenvolvedores explicando como o sistema de Papéis de Jogadores afeta o posicionamento sem a bola. (Fonte de base mecânica do jogo).
-2. Guia Tático do Reddit (r/FifaCareers): Thread: "The Ultimate Guide to Countering Meta Formations in Career Mode". PDF compilado das melhores discussões comunitárias sobre como anular o script da CPU.
+1. O Guia Definitivo da Comunidade sobre FC IQ (r/EASportsFC): Embora seja do sub geral, esta é uma das melhores threads escritas por usuários dissecando como o novo sistema funciona contra a IA e online.
+* Link: [https://www.reddit.com/r/EASportsFC/comments/1fofhix/the_comprehensive_guide_to_fc_iq_player_roles_and/];
+2. Megathread de Sliders e Realismo do Operation Sports (r/FifaCareers): Esta é a thread clássica onde a comunidade do Modo Carreira debate como evitar o "script" da CPU alterando a compactação das linhas. É daqui que o NotebookLM tira a base para entender por que a CPU ataca pelo meio quando a sua linha defensiva está desregulada.
+* Link: [https://www.reddit.com/r/FifaCareers/comments/1fp2g8x/os_community_sliders_ea_fc_latest_version/];
 3. The Coaches' Voice - Táticas no Futebol Real: Artigos gratuitos adaptados (ex: "Como o 4-3-3 vence o 4-4-2"). O EA FC 26 beneficia-se muito da aplicação de táticas reais (Overloads, Inverted Fullbacks, entre outros).
-4. Operation Sports Forums - Sliders & Realism Guide: Fórum focado em simulação. PDF detalhando como o ritmo de jogo (Pace) e a compactação defensiva funcionam no motor gráfico atual.
+* Links: [https://www.coachesvoice.com/cv/4-3-3-formation-football-tactics-explained-klopp-pep/], [https://www.coachesvoice.com/cv/inverted-full-backs-cancelo-zinchenko-alexander-arnold/];
+4. Operation Sports Forums - Sliders & Realism Guide: A comunidade do fórum Operation Sports é a criadora oficial dos famosos "OS Community Sliders". Eles testam o jogo para descobrir como a Inteligência Artificial do FIFA/EA FC reage a cada configuração de tática e slider.
+* Link: [https://forums.operationsports.com/forums/ea-sports-fc-sliders/];
 ## 3. Engenharia de Prompts e "Cicatrizes" (Troubleshooting)
 Para extrair o melhor conhecimento do NotebookLM, testei diferentes abordagens. Aqui está o diário de bordo:
 ### Tentativa 1:
